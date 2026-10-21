@@ -24,9 +24,11 @@ Independent, unofficial async Rust SDKs for OpenAI, the Gemini Developer API, an
 - [Pagination and polling](Pagination-and-Polling)
 - [Errors and troubleshooting](Troubleshooting)
 - [Webhooks](Webhooks)
+- [Core transport examples](Core-Transport)
 - [Testing and contributing](Testing-and-Contributing)
 - [Releasing](Releasing), [release notes](Release-Notes), and [changelog](Changelog)
 - [Security policy](Security)
+- [Documentation version](Documentation-Version) and [wiki maintenance](Wiki-Maintenance)
 
 ## About these docs
 
