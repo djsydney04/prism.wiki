@@ -169,4 +169,3 @@ pub type WebSocketConnection = WebSocketStream<MaybeTlsStream<TcpStream>>;
 ```
 
 Raw connection, for applications requiring the underlying stream/sink traits. Raw tungstenite diagnostics may contain payloads; avoid logging sensitive data.
-

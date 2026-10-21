@@ -282,4 +282,3 @@ async fn main() -> prism_groq::Result<()> {
     Ok(())
 }
 ```
-

@@ -1070,4 +1070,3 @@ pub fn function_response(name: impl Into<String>, response: Value) -> Self
 ```
 
 Supply a tool result. Calling the tool itself is the application’s job.
-

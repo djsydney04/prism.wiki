@@ -712,4 +712,3 @@ pub type Extra = BTreeMap<String, Value>;
 ```
 
 Unknown JSON properties, kept for forwards compatibility.
-

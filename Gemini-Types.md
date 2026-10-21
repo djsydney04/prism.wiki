@@ -618,4 +618,3 @@ Additional request or response fields supported by the provider.
 ```text
 pub type GenerateContentBatch = Batch;
 ```
-

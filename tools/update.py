@@ -132,8 +132,6 @@ def generate(source, wiki):
             items.append((name, declaration.text(), description, methods, item_url))
         counts[title] = {"items": len(items), "methods": sum(len(item[3]) for item in items)}
         header = f"# {title} API reference\n\n[Home](Home) · [{title} guide]({title}-Guide) · [{title} types]({title}-Types)\n\n"
-        if title == "Core":
-            header = header.replace("Core guide](Core-Guide)", "Core guide](Core-Guide)")
         header += f"Generated from Prism `{revision[:7]}`. Includes macro-generated methods and public inherent methods. Reexported shared transport types are documented in [Core API](Core-API). Signatures are Rust declarations, not runnable examples.\n\n"
         api = [header, "## Index\n\n"]
         for name, declaration, description, methods, item_url in items:
@@ -162,6 +160,8 @@ def generate(source, wiki):
             examples.append(f"## {provider}: {path.stem}\n\n[Source]({source_url}{path.relative_to(source)})\n\n```sh\ncargo run -p prism-{provider} --example {path.stem}\n```\n\n```rust\n{path.read_text().rstrip()}\n```\n\n")
     (wiki / "Examples.md").write_text("".join(examples))
     (wiki / "Documentation-Version.md").write_text(f"# Documentation version\n\nWorkspace version: `{version}`. Required Rust: `{rust_version}+`.\n\nSource snapshot: [`{revision}`](https://github.com/djsydney04/prism/tree/{revision}). The source snapshot may include development changes after the last published package release.\n\nThe wiki combines usage guides, runnable examples, coverage matrices, generated method signatures and public type declarations. It covers the implementation at this source snapshot. Read the coverage pages for boundaries between typed support, generic resources, mock-tested contracts, and live provider availability.\n\nGenerated inventory (each item counted in its defining crate):\n\n| Crate | Public items | Public inherent methods |\n| --- | ---: | ---: |\n" + "".join(f"| {key} | {value['items']} | {value['methods']} |\n" for key, value in counts.items()) + "\nSee [Wiki maintenance](Wiki-Maintenance) to refresh these pages.\n")
+    for page in wiki.glob("*.md"):
+        page.write_text("\n".join(line.rstrip() for line in page.read_text().splitlines()).rstrip() + "\n")
     return counts
 
 

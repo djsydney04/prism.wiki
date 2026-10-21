@@ -15,7 +15,7 @@ WebSocket connections. Unknown fields and event types are retained.
 
 ```toml
 [dependencies]
-prism-openai = "0.2.2" 
+prism-openai = "0.2.2"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 futures-util = "0.3"
 ```

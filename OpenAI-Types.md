@@ -515,4 +515,3 @@ pub type WebhookResult<T> = Result<T, WebhookError>;
 ```
 
 Result for local webhook verification, independent of HTTP client errors.
-

@@ -24,9 +24,9 @@ Add the crates you need from crates.io:
 
 ```toml
 [dependencies]
-prism-openai = "0.2.2" 
-prism-gemini = "0.2.2" 
-prism-groq = "0.2.2" 
+prism-openai = "0.2.2"
+prism-gemini = "0.2.2"
+prism-groq = "0.2.2"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 ```
 

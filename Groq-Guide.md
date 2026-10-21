@@ -9,7 +9,7 @@ Groq SDK is wrapped or copied. Not affiliated with Groq.
 
 ```toml
 [dependencies]
-prism-groq = "0.2.2" 
+prism-groq = "0.2.2"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 futures-util = "0.3"
 ```

@@ -552,4 +552,3 @@ pub fn into_inner(self) -> WebSocketConnection
 ```
 
 Access the raw socket; low-level errors are no longer redacted by this SDK.
-

@@ -603,4 +603,3 @@ pub fn new(
 ```text
 pub fn function(name: impl Into<String>, parameters: Value) -> Self
 ```
-
